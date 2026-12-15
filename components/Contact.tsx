@@ -7,11 +7,11 @@ export function Contact() {
     <Section id="contact" label="05. get in touch" title="Contact">
       <div className="rounded-lg border border-border bg-surface p-8 text-center">
         <h3 className="text-xl font-semibold text-fg">
-          Let&apos;s build something.
+          Let&apos;s work together.
         </h3>
         <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted">
-          I&apos;m open to backend and full-stack opportunities. Whether you have
-          a question or just want to say hi, my inbox is always open.
+          I&apos;m open to Software Engineer, Backend, and Full Stack roles.
+          The best way to reach me is by email.
         </p>
         <a
           href={`mailto:${profile.email}`}

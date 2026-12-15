@@ -30,8 +30,7 @@ export function Nav() {
     >
       <nav className="mx-auto flex max-w-content items-center justify-between px-6 py-4">
         <a href="#" className="font-mono text-sm font-semibold text-fg">
-          {profile.name.toLowerCase().replace(/\s+/g, "")}
-          <span className="text-accent">.dev</span>
+          {profile.name}
         </a>
 
         <ul className="hidden items-center gap-6 text-sm text-muted sm:flex">

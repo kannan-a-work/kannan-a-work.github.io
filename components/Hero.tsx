@@ -11,7 +11,7 @@ export function Hero() {
         {profile.name}.
       </h1>
       <h2 className="mt-2 animate-fade-up text-3xl font-bold tracking-tight text-muted sm:text-5xl [animation-delay:120ms] [animation-fill-mode:both]">
-        I build backend systems that ship.
+        I build reliable backend systems and web applications.
       </h2>
       <p className="mt-6 max-w-xl animate-fade-up text-base leading-relaxed text-muted [animation-delay:180ms] [animation-fill-mode:both]">
         {profile.tagline}
